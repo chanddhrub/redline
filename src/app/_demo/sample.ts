@@ -123,7 +123,7 @@ export const findings: Finding[] = [
     meaning:
       "For a year and a half after you leave — including if they let you go — you cannot work for a competitor anywhere in the US. The sentence does not say which businesses count as competing.",
     counter:
-      "Reduce the period to six months, limit it to the named competitors listed in an appendix, and apply it only within 50 miles of your assigned office. Strike the clause entirely where employment ends without cause.",
+      "For a period of six (6) months following the termination of your employment, other than a termination by the Company without cause, you shall not, directly or indirectly, engage in or provide services to any business named in Appendix A within fifty (50) miles of the office to which you were assigned.",
     measures: [
       { label: "Duration", value: "18 months" },
       { label: "Geography", value: "United States" },
@@ -141,7 +141,7 @@ export const findings: Finding[] = [
     meaning:
       "You give up a court hearing and a jury for anything arising from your employment, and you cannot join other employees in a shared claim. The venue is fixed to one county regardless of where you work.",
     counter:
-      "Carve out statutory discrimination, harassment and wage claims. Make the obligation mutual, require the Company to pay the arbitrator's fees, and set the venue where you actually work.",
+      "You and the Company agree that any dispute arising out of or relating to this Agreement or your employment, other than claims of statutory discrimination, harassment or unpaid wages, shall be resolved by final and binding arbitration administered in the county where you primarily work. This obligation binds you and the Company equally, and the Company will pay all of the arbitrator's fees and costs.",
     measures: [
       { label: "Duration", value: "Indefinite" },
       { label: "Scope", value: "Any employment dispute" },
@@ -159,7 +159,7 @@ export const findings: Finding[] = [
     meaning:
       "Anything you make while employed here belongs to the Company, explicitly including work built on your own machine on a Sunday. A side project started after your first day is covered by this sentence as written.",
     counter:
-      "Limit the assignment to work that relates to the Company's actual business or uses its resources, and attach a schedule of your existing projects that this agreement does not touch.",
+      "You agree to assign to the Company all right, title, and interest in any invention, work of authorship, or improvement that you conceive or reduce to practice during the term of your employment and that either relates to the Company's business or is developed using Company resources. This assignment does not apply to the projects listed in Schedule A, which remain yours.",
     measures: [
       { label: "Duration", value: "Full term of employment" },
       { label: "Own time", value: "Included" },
@@ -177,7 +177,7 @@ export const findings: Finding[] = [
     meaning:
       "Leave or be let go inside a year and you owe the whole $25,000 back — the gross figure, not the amount that reached your account after tax. You would repay money you never received.",
     counter:
-      "Prorate the repayment by completed months of service, cap it at the net amount actually received, and remove the obligation where the Company ends the employment without cause.",
+      "If you resign or the Company ends your employment for cause within twelve (12) months of your start date, you agree to repay the net amount of the signing bonus you received, reduced by one-twelfth for each full month of service you completed, within thirty (30) days of your last day of employment. No repayment is owed if the Company ends your employment without cause.",
     measures: [
       { label: "Duration", value: "12 months" },
       { label: "Amount at stake", value: "$25,000 gross" },

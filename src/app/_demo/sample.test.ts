@@ -19,4 +19,19 @@ describe("sample findings", () => {
       for (const claim of claims) expect(claim).not.toMatch(unilateralPower);
     });
   }
+
+  /**
+   * A counter-offer is shown under "Counter-offer to send back", so it has to
+   * be replacement wording for the clause, not directions for drafting one.
+   * No sentence of it may open with an editing instruction.
+   */
+  const editingVerb =
+    /^(Reduce|Limit|Strike|Carve|Make|Require|Set|Remove|Prorate|Cap|Attach|Apply|Add|Delete|Replace|Change|Narrow|Shorten|Insert|Ask)\b/;
+
+  for (const f of findings) {
+    it(`${f.code} counter-offer is replacement wording, not editing directions`, () => {
+      const sentences = f.counter.split(/(?<=[.;])\s+/).map((x) => x.trim());
+      for (const sentence of sentences) expect(sentence).not.toMatch(editingVerb);
+    });
+  }
 });

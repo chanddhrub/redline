@@ -24,12 +24,13 @@ Tested in Chrome against https://redline-roan-iota.vercel.app/ on November 9, 20
 - **What happened.** On both loads, the heading said “When nothing is wrong, you still get a receipt.” The explanation below it says no flags does not mean safe to sign, and the sample receipt explicitly leaves other clauses and missing terms unreviewed.
 - **Severity.** Misleads a reader.
 
-## 4. The landing-page counter-offers are instructions to draft an edit
+## 4. The landing-page counter-offers are instructions to draft an edit (fixed)
 
 - **Steps.** Open https://redline-roan-iota.vercel.app/. Read the “Counter-offer to send back” under CR-1, then select CR-2 and read its counter-offer. Reload and select CR-2 again.
 - **PRD promise (§3, item 6).** “replacement language for the flagged clause, written against the sentence shown.”
 - **What happened.** CR-1 said to “Reduce the period to six months” and “Strike the clause entirely” in some cases. CR-2 said to “Carve out” claims and “Make the obligation mutual.” The same CR-2 instructions returned after reload. The sample shows editing directions beneath the send-back label, so the reader still has to draft the replacement clause.
 - **Severity.** Stops a reader.
+- **Fixed.** On branch `fix-critical-findings`: every `counter` in `src/app/_demo/sample.ts` is now a replacement clause written against its quoted sentence. `src/app/_demo/sample.test.ts` fails if any sentence of a sample counter-offer opens with an editing instruction.
 
 ## Seen once
 
