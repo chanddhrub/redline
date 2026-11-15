@@ -2,12 +2,13 @@
 
 Tested in Chrome against https://redline-roan-iota.vercel.app/ on November 9, 2026.
 
-## 1. The sample flag says the employer gets to define its own competition
+## 1. The sample flag says the employer gets to define its own competition (fixed)
 
 - **Steps.** Open https://redline-roan-iota.vercel.app/. Read the preselected CR-1 flag and compare its explanation with the highlighted non-compete sentence. Refresh and compare them again.
 - **PRD promise (§4, “The single falsifying result”).** “a user or a lawyer produces a flag whose quoted sentence does not support the claim made about it.”
 - **What happened.** Both times the sample said “the limit is whatever the Company later says it is.” Its source sentence restricts work for businesses that compete with the company. It does not give the company unilateral power to decide which businesses count. The interface presents that inference in the flag explanation as if it came from the contract.
 - **Severity.** Misleads a reader.
+- **Fixed.** On branch `fix-critical-findings`: the CR-1 explanation in `src/app/_demo/sample.ts` now says only that the sentence does not say which businesses count as competing. `src/app/_demo/sample.test.ts` fails if a sample explanation credits the Company with a power its sentence does not grant.
 
 ## 2. The coverage receipt lists the four checked clause types under “Not reviewed”
 

@@ -121,7 +121,7 @@ export const findings: Finding[] = [
     sentence:
       "For a period of eighteen (18) months following the termination of your employment for any reason, you shall not, directly or indirectly, engage in or provide services to any business that competes with the Company anywhere in the United States.",
     meaning:
-      "For a year and a half after you leave — including if they let you go — you cannot work for a competitor anywhere in the US. The sentence does not define which businesses compete, so the limit is whatever the Company later says it is.",
+      "For a year and a half after you leave — including if they let you go — you cannot work for a competitor anywhere in the US. The sentence does not say which businesses count as competing.",
     counter:
       "Reduce the period to six months, limit it to the named competitors listed in an appendix, and apply it only within 50 miles of your assigned office. Strike the clause entirely where employment ends without cause.",
     measures: [
