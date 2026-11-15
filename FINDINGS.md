@@ -17,12 +17,13 @@ Tested in Chrome against https://redline-roan-iota.vercel.app/ on November 9, 20
 - **What happened.** Both receipts marked all four clause types as “Checked. Nothing here qualifies.” The first bullet under “Not reviewed” then began “Only the four clause types above.” The following sentences say that pay, hours and other items were outside the review, so the first bullet contradicts the status immediately above it.
 - **Severity.** Misleads a reader.
 
-## 3. The landing page equates a clean receipt with “nothing is wrong”
+## 3. The landing page equates a clean receipt with “nothing is wrong” (fixed)
 
 - **Steps.** Open https://redline-roan-iota.vercel.app/. Click What a clean document returns and read the heading above the example receipt. Reload and read it again.
 - **PRD promise (§4, T6).** “If they say "it's fine" rather than naming the four clause types and the limits, the coverage receipt has failed and that is a design bug, not a copy tweak.”
 - **What happened.** On both loads, the heading said “When nothing is wrong, you still get a receipt.” The explanation below it says no flags does not mean safe to sign, and the sample receipt explicitly leaves other clauses and missing terms unreviewed.
 - **Severity.** Misleads a reader.
+- **Fixed.** On branch `fix-critical-findings`: the heading in `src/app/page.tsx` now reads “When nothing is flagged, you still get a receipt.” No automated test: the vitest suite runs in node without rendering React, so check by hand that the heading above the example receipt says “flagged”, not “wrong”.
 
 ## 4. The landing-page counter-offers are instructions to draft an edit (fixed)
 

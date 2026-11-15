@@ -136,7 +136,7 @@ export default function Home() {
           <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-16">
             <div>
               <h2 className={STATEMENT}>
-                <span className="text-graphite">When nothing is wrong, </span>
+                <span className="text-graphite">When nothing is flagged, </span>
                 <span className="text-[#757575]">you still get a receipt.</span>
               </h2>
               <p className="mt-6 max-w-[54ch] text-[1.0625rem] leading-relaxed text-soft">
